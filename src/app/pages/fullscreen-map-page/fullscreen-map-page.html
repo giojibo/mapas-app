@@ -1,0 +1,25 @@
+<div #map></div>
+<section id="controls">
+  <h2 class="text-2xl font-bold text-black mb-2">
+    Zoom
+
+    <small class="text-gray-500 font-normal">{{zoom() | number: "1.0-0"}}</small>
+  </h2>
+ <input type="range" min="1" max="19" [value]="zoom()" (input)="zoom.set(+txtZoom.value)" #txtZoom
+  class="range text-blue-300 [--range-bg:orange] [--range-thumb:blue] [--range-fill:0]" />
+
+  <h2 class="text-2xl font-bold text-black mb-2">Coordenadas</h2>
+  <pre
+    class="text-sm text-gray-500 font-normal"
+  >{{
+      {
+        latitud:coordenadas().lat | number: '1.4-4',
+        longuitud:coordenadas().lng | number: '1.4-4'
+      } | json
+    }}
+  </pre>
+  <button class="btn-block" (click)="cambiarASatellite()" class="btn-estilo">
+    Ver Satélite
+  </button>
+</section>
+
