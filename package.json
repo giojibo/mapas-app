@@ -29,6 +29,7 @@
     "@angular/forms": "^20.3.0",
     "@angular/platform-browser": "^20.3.0",
     "@angular/router": "^20.3.0",
+    "@angular/service-worker": "^20.3.16",
     "@tailwindcss/postcss": "^4.1.18",
     "mapbox-gl": "^3.18.0",
     "rxjs": "~7.8.0",
